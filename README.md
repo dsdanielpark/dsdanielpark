@@ -14,17 +14,13 @@
 
 
 <br>
-
-
 <p align="center">
-<a href="https://github.com/dsdanielpark">
-  
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=dsdanielpark&show_icons=true&theme=nord&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=dsdanielpark&layout=compact&langs_count=8&theme=nord"/>
-</a>
-
-
+  <a href="https://github.com/dsdanielpark">
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=dsdanielpark&show_icons=true&theme=nord&include_all_commits=true&count_private=true" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dsdanielpark&layout=compact&langs_count=8&theme=nord" />
+  </a>
 </p>
+
 
 
 
